@@ -119,12 +119,14 @@ export function ImageField({
   onChange,
   suggestions = [],
   maxDimension,
+  targetBytes,
 }: {
   label: string;
   value: string;
   onChange: (value: string) => void;
   suggestions?: string[];
   maxDimension?: number;
+  targetBytes?: number;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
@@ -136,7 +138,7 @@ export function ImageField({
     if (!file) return;
     setBusy(true);
     try {
-      onChange(await optimizeImage(file, maxDimension));
+      onChange(await optimizeImage(file, maxDimension, targetBytes));
       toast.success('Imagen lista. Se subirá al publicar.');
     } catch (error) {
       toast.error(error instanceof Error ? error.message : 'No se pudo procesar la imagen');

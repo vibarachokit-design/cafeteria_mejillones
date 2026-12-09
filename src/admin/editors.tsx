@@ -250,7 +250,8 @@ export function ProductsEditor({ content, onChange }: EditorProps) {
             value={selected.image}
             onChange={(image) => updateSelected({ image })}
             suggestions={imageSuggestions}
-            maxDimension={1200}
+            maxDimension={1000}
+            targetBytes={120_000}
           />
         </Card>
       ) : (
@@ -360,6 +361,7 @@ export function TextsEditor({ content, onChange }: EditorProps) {
           value={brand.logo}
           onChange={(logo) => set('brand', { logo })}
           maxDimension={600}
+          targetBytes={80_000}
         />
       </Card>
 
