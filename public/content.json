@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:12:23.000Z",
+  "updatedAt": "2026-12-09T15:02:02.000Z",
   "brand": {
     "name": "Espacio Kihnally",
     "slogan": "Donde el Norte se siente",
@@ -218,7 +218,7 @@
       "name": "Butterfly Lemonade",
       "description": "Una novedosa propuesta de limonada con te de mariposa, miel y agua con gas.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/0c4e7c5c-a905-4761-a95a-76d7cf3d486e.webp",
+      "image": "uploads/1796828516053-001-butterfly-lemonade.webp",
       "category": "novedades",
       "popular": true
     },
@@ -227,7 +227,7 @@
       "name": "Tropical Coldbrew",
       "description": "Una combinacion perfecta de cafe de especialidad infusionado en frio, syrup de maracuya, agua con gas y el toque exotico de pulpa de mango.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/fad4780a-6daa-4611-a5ab-c2182ec92abb.webp",
+      "image": "uploads/1796828516053-002-tropical-coldbrew.webp",
       "category": "novedades",
       "popular": true
     },
@@ -276,7 +276,7 @@
       "name": "Capuccino tradicional",
       "description": "Clasico y reconfortante: espresso con leche vaporizada y una suave capa de espuma.",
       "price": 3900,
-      "image": "cafe-latte.jpg",
+      "image": "uploads/1796828516053-008-capuccino-tradicional.webp",
       "category": "tazas",
       "popular": true
     },
@@ -293,7 +293,7 @@
       "name": "Mockaccino",
       "description": "Fusion irresistible de espresso, leche vaporizada y chocolate. Cremoso, suave y con toque dulce.",
       "price": 3900,
-      "image": "cafe-latte.jpg",
+      "image": "uploads/1796828516053-010-mockaccino.webp",
       "category": "tazas"
     },
     {
@@ -301,7 +301,7 @@
       "name": "Cafe Hawaiano",
       "description": "Espresso intenso con crema de coco, leche caliente y un toque de vainilla o caramelo.",
       "price": 3900,
-      "image": "cafe-latte.jpg",
+      "image": "uploads/1796828516053-011-cafe-hawaiano.webp",
       "category": "tazas"
     },
     {
@@ -406,7 +406,7 @@
       "name": "Bombon ice",
       "description": "Version helada del clasico cafe bombon: espresso sobre leche condensada fria, servido con hielo.",
       "price": 4200,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796828516053-024-bombon-ice.webp",
       "category": "refrescos"
     },
     {
@@ -422,7 +422,7 @@
       "name": "Cafe Helado",
       "description": "Cafe filtrado o espresso servido bien frio, con hielo y toque de azucar o leche a eleccion.",
       "price": 4000,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796828516053-026-cafe-helado.webp",
       "category": "refrescos"
     },
     {
@@ -439,7 +439,7 @@
       "name": "Limonadas sabores",
       "description": "Refrescante limonada con opcion de sabores: jengibre, menta o albahaca.",
       "price": 4200,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796828516053-028-limonadas-sabores.webp",
       "category": "refrescos"
     },
     {
@@ -455,7 +455,7 @@
       "name": "Bebidas Express",
       "description": "Refrescos clasicos bien frios: Coca-Cola, Fanta y Sprite.",
       "price": 1000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/5c2042ae-1b24-47f3-8fae-8e75637dd2e3.webp",
+      "image": "uploads/1796828516053-030-bebidas-express.webp",
       "category": "refrescos"
     },
     {
@@ -463,7 +463,7 @@
       "name": "Bebidas 600ML",
       "description": "Refrescos clasicos bien frios: Coca-Cola, Fanta y Sprite.",
       "price": 1800,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/49e0a0f6-34a7-48c3-bb23-3f85a49be14e.webp",
+      "image": "uploads/1796828516053-031-bebidas-600ml.webp",
       "category": "refrescos"
     },
     {
@@ -471,7 +471,7 @@
       "name": "Agua",
       "description": "Agua con o sin gas.",
       "price": 1200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/5c2042ae-1b24-47f3-8fae-8e75637dd2e3.webp",
+      "image": "uploads/1796828516053-032-agua.webp",
       "category": "refrescos"
     },
     {
@@ -528,7 +528,7 @@
       "name": "Ciabatta champinon",
       "description": "Crujiente pan ciabatta con champinones salteados, palta, lechuga y tomate.",
       "price": 7500,
-      "image": "uploads/1796825530685-28-ciabatta-pollo-palta-2.webp",
+      "image": "uploads/1796828516053-039-ciabatta-champinon.webp",
       "category": "ciabatta"
     },
     {
@@ -553,7 +553,7 @@
       "name": "Ciabatta bacon",
       "description": "Crujiente pan ciabatta con tocino dorado, lechuga fresca, tomate y queso derretido.",
       "price": 7700,
-      "image": "uploads/1796825530685-18-ciabatta-vegetariana.webp",
+      "image": "uploads/1796828516053-042-ciabatta-bacon.webp",
       "category": "ciabatta"
     },
     {
@@ -561,7 +561,7 @@
       "name": "Ciabatta Carne",
       "description": "Crujiente pan ciabatta relleno con carne desmenuzada, palta fresca, lechuga y tomate.",
       "price": 7700,
-      "image": "uploads/1796825530685-28-ciabatta-pollo-palta-2.webp",
+      "image": "uploads/1796828516053-043-ciabatta-carne.webp",
       "category": "ciabatta"
     },
     {
@@ -569,7 +569,7 @@
       "name": "Pizza Napolitana Artesanal",
       "description": "Masa hecha por nosotros con queso, tomate, jamon, oregano y aceitunas.",
       "price": 5500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/92961830-6fa8-44ed-9a12-9a8314249849.webp",
+      "image": "uploads/1796828516053-044-pizza-napolitana-artesanal.webp",
       "category": "pizzas",
       "popular": true
     },
@@ -578,7 +578,7 @@
       "name": "Pizza Colores",
       "description": "Masa artesanal con queso fundido, jamon, pimenton, tomate cherry y aceitunas.",
       "price": 5500,
-      "image": "empanadas.jpg",
+      "image": "uploads/1796828516053-045-pizza-colores.webp",
       "category": "pizzas"
     },
     {
@@ -594,7 +594,7 @@
       "name": "Pizza Hawaiana",
       "description": "Masa artesanal con queso fundido, jamon y trozos de pina jugosa.",
       "price": 5500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/199d6220-9b6c-4da8-8fdc-440088078b71.webp",
+      "image": "uploads/1796828516053-047-pizza-hawaiana.webp",
       "category": "pizzas"
     },
     {
@@ -602,7 +602,7 @@
       "name": "Pizza Choclo & Queso",
       "description": "Masa artesanal con queso fundido, granos de choclo, pimenton y aceitunas.",
       "price": 5500,
-      "image": "empanadas.jpg",
+      "image": "uploads/1796828516053-048-pizza-choclo-queso.webp",
       "category": "pizzas"
     },
     {
@@ -675,7 +675,7 @@
       "name": "Fajita Vegetariana",
       "description": "Tortilla suave rellena con champinones salteados, lechuga, palta, tomate y granos de choclo.",
       "price": 3900,
-      "image": "mariscos.jpg",
+      "image": "uploads/1796828516053-057-fajita-vegetariana.webp",
       "category": "fajitas"
     },
     {
