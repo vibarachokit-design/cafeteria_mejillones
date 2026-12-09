@@ -170,3 +170,69 @@
   background: rgba(0, 180, 216, 0.3);
   color: #0a4d68;
 }
+
+/* Cielo con gaviotines y gaviotas detrás de la carta */
+.birds-sky {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: linear-gradient(180deg, #e6f7fb 0%, #f4fbfd 45%, #fdf8ef 100%);
+}
+
+.bird {
+  position: absolute;
+  left: 0;
+  width: var(--size);
+  height: var(--size);
+  will-change: transform;
+  animation-name: bird-cross, bird-bob;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+  animation-direction: normal, alternate;
+}
+
+.bird-sprite {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--size) * var(--frames)) var(--size);
+  animation-name: bird-flap;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bird-cross {
+  from { transform: translateX(-20vw); }
+  to { transform: translateX(110vw); }
+}
+
+@keyframes bird-bob {
+  from { translate: 0 -14px; }
+  to { translate: 0 14px; }
+}
+
+@keyframes bird-flap {
+  from { background-position-x: 0; }
+  to { background-position-x: calc(var(--size) * var(--frames) * -1); }
+}
+
+@media (max-width: 767px) {
+  .bird {
+    filter: saturate(0.8);
+    scale: 0.75;
+  }
+  .bird-sprite {
+    opacity: 0.7;
+  }
+  .birds-sky .bird:nth-child(n + 6) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bird,
+  .bird-sprite {
+    animation-play-state: paused;
+  }
+}

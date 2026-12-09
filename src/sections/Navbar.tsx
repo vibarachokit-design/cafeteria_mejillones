@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, BookOpen, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useContent } from '@/context/ContentContext';
 import { resolveImage } from '@/content/images';
 
@@ -82,25 +82,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      <div className="md:hidden fixed bottom-4 left-4 right-4 z-50">
-        <a
-          href="#menu"
-          className="w-full bg-ocean-900 text-white rounded-2xl px-4 py-4 shadow-2xl flex items-center justify-between"
-        >
-          <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-full bg-white/15 flex items-center justify-center">
-              <BookOpen className="w-5 h-5" />
-            </div>
-            <div className="text-left">
-              <p className="text-sm text-white/70">Explora la carta</p>
-              <p className="font-semibold">Ver productos y precios</p>
-            </div>
-          </div>
-          <span className="text-sm font-medium bg-white text-ocean-900 px-3 py-1 rounded-full">
-            Abrir
-          </span>
-        </a>
-      </div>
     </nav>
   );
 };

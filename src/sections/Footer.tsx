@@ -15,7 +15,7 @@ const Footer = () => {
   ].filter((link) => link.show);
 
   return (
-    <footer className="bg-ocean-900 text-white pb-24 md:pb-0">
+    <footer className="bg-ocean-900 text-white">
       <div className="relative h-20 bg-ocean-50/50">
         <svg
           className="absolute bottom-0 w-full h-20"

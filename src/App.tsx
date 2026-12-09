@@ -7,6 +7,7 @@ import About from './sections/About';
 import Gallery from './sections/Gallery';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
+import FlyingBirds from './sections/FlyingBirds';
 
 const AdminApp = lazy(() => import('./admin/AdminApp'));
 
@@ -25,16 +26,19 @@ function PreviewBanner() {
 function PublicSite() {
   return (
     <ContentProvider>
-      <div className="min-h-screen bg-ocean-50/30">
+      <div className="min-h-screen">
         <PreviewBanner />
+        <FlyingBirds />
         <Navbar />
-        <main>
+        <main className="relative z-10">
           <Menu />
           <About />
           <Gallery />
           <Contact />
         </main>
-        <Footer />
+        <div className="relative z-10">
+          <Footer />
+        </div>
         <Toaster position="top-center" richColors />
       </div>
     </ContentProvider>
