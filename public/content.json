@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:20:10.349Z",
+  "updatedAt": "2026-12-09T14:12:23.000Z",
   "brand": {
     "name": "Espacio Kihnally",
     "slogan": "Donde el Norte se siente",
@@ -236,7 +236,7 @@
       "name": "Mocktail de Hibiscus",
       "description": "Refrescante y levemente acida, elaborada con flor de jamaica, una onza de jugo de limon natural y hojas frescas de menta.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/5cc45e6a-f0ff-4559-8c89-c728fe931e87.webp",
+      "image": "uploads/1796825530685-01-mocktail-de-hibiscus.webp",
       "category": "novedades"
     },
     {
@@ -244,7 +244,7 @@
       "name": "Leche Dorada",
       "description": "Deliciosa combinacion de curcuma, especias y leche vegetal o tradicional, ideal para un momento de bienestar.",
       "price": 3500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/f5efeaa0-c33d-4547-8ce2-8d73564ab64d.webp",
+      "image": "uploads/1796825530685-02-leche-dorada.webp",
       "category": "novedades"
     },
     {
@@ -252,7 +252,7 @@
       "name": "Expresso",
       "description": "Intenso cafe de grano expresso.",
       "price": 2000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/b19ee86e-512c-41d9-a327-8a0b34c18752.webp",
+      "image": "uploads/1796825530685-03-expresso.webp",
       "category": "tazas"
     },
     {
@@ -260,7 +260,7 @@
       "name": "Americano",
       "description": "Una taza intensa y aromatica preparada con cafe de grano recien molido. Sabor profundo y cuerpo suave.",
       "price": 3190,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/2555401b-38fb-4295-acc5-95a94d02b438.webp",
+      "image": "uploads/1796825530685-04-americano.webp",
       "category": "tazas"
     },
     {
@@ -268,7 +268,7 @@
       "name": "Cortado",
       "description": "Espresso intenso suavizado con un toque de leche caliente. Equilibrio perfecto entre fuerza y cremosidad.",
       "price": 3290,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/75908d40-f723-4f41-b1e9-9630b6ac7ee8.webp",
+      "image": "uploads/1796825530685-05-cortado-latte.webp",
       "category": "tazas"
     },
     {
@@ -285,7 +285,7 @@
       "name": "Capuccino sabores",
       "description": "Tu clasico capuchino, con un toque unico. Disponible en vainilla, canela, caramelo o avellana.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/6b75f770-f87e-4a15-97cb-892560670aa7.webp",
+      "image": "uploads/1796825530685-06-capuccino-sabores.webp",
       "category": "tazas"
     },
     {
@@ -309,7 +309,7 @@
       "name": "Chai latte",
       "description": "Infusion especiada de te negro con canela, jengibre, clavo y cardamomo, mezclada con leche vaporizada.",
       "price": 3900,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/c02b7025-c9ad-429c-acfe-54b89275eaa9.webp",
+      "image": "uploads/1796825530685-07-chai-latte-especias.webp",
       "category": "tazas"
     },
     {
@@ -317,7 +317,7 @@
       "name": "Cafe bombon",
       "description": "Espresso intenso servido sobre una base de leche condensada. Dulce, cremoso y equilibrado.",
       "price": 3900,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/38e526df-cb98-40f5-911f-70a5b532f5c3.webp",
+      "image": "uploads/1796825530685-08-cafe-bombon.webp",
       "category": "tazas"
     },
     {
@@ -325,7 +325,7 @@
       "name": "Chocolate caliente",
       "description": "Espeso, cremoso y reconfortante. Preparado con cacao de calidad y leche caliente.",
       "price": 3900,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/3b1b0827-b57e-4a40-84e6-6d8e9bca6542.webp",
+      "image": "uploads/1796825530685-09-chocolate-caliente-cappuccino.webp",
       "category": "tazas"
     },
     {
@@ -333,7 +333,7 @@
       "name": "Matcha latte",
       "description": "Mezcla suave de te verde matcha con leche. Rica en antioxidantes y energia natural.",
       "price": 3900,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/adc63a4b-656a-441e-8930-a2f893df2e7a.webp",
+      "image": "uploads/1796825530685-10-matcha-latte.webp",
       "category": "tazas"
     },
     {
@@ -341,7 +341,7 @@
       "name": "Te con leche",
       "description": "Natural entera, sin lactosa, almendras, arroz o coco. Elige la que mas te guste.",
       "price": 2000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/e506a21c-c79b-484d-b591-78b05da430e1.webp",
+      "image": "uploads/1796825530685-30-te-con-leche.webp",
       "category": "tazas"
     },
     {
@@ -349,7 +349,7 @@
       "name": "Te clasico",
       "description": "Seleccion de tes en bolsa: negro o verde. Servidos con agua caliente.",
       "price": 1500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/3b4b14d8-395e-4f4c-8caa-274271991a04.webp",
+      "image": "uploads/1796825530685-31-te-clasico.webp",
       "category": "tazas"
     },
     {
@@ -357,7 +357,7 @@
       "name": "Te de hoja en tetera (4 personas)",
       "description": "Infusion natural elaborada con hojas seleccionadas, servida en tetera para compartir.",
       "price": 4500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/e92e960d-848b-494f-93ea-351f196e0db2.webp",
+      "image": "uploads/1796825530685-32-te-de-hoja-tetera.webp",
       "category": "tazas"
     },
     {
@@ -365,7 +365,7 @@
       "name": "Milkshake sabores",
       "description": "Batido a base de helado de vainilla. Puedes elegir chocolate, cafe o cookies.",
       "price": 4500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/435826b8-a051-4b44-9809-2c939681a84e.webp",
+      "image": "uploads/1796825530685-33-milkshake-chocolate.webp",
       "category": "refrescos",
       "popular": true
     },
@@ -374,7 +374,7 @@
       "name": "Matcha Latte Helado",
       "description": "Refrescante mezcla de te verde matcha con leche fria y hielo.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/7b12431c-bbd5-435f-913f-f63f933256ff.webp",
+      "image": "uploads/1796825530685-34-matcha-latte-helado.webp",
       "category": "refrescos"
     },
     {
@@ -382,7 +382,7 @@
       "name": "Chai Latte Ice",
       "description": "Infusion especiada de te negro con canela, jengibre, clavo y cardamomo, con leche fria y hielo.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/e2126ced-ec47-4fa6-aa74-2a7b02ae007a.webp",
+      "image": "uploads/1796825530685-20-chai-latte-ice.webp",
       "category": "refrescos"
     },
     {
@@ -390,7 +390,7 @@
       "name": "Manzanilla Latte Ice",
       "description": "Infusion relajante de manzanilla con leche fria y hielo.",
       "price": 3800,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796825530685-40-manzanilla-latte-ice.webp",
       "category": "refrescos"
     },
     {
@@ -398,7 +398,7 @@
       "name": "Menta Latte Ice",
       "description": "Infusion refrescante de menta con leche fria y hielo.",
       "price": 3800,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796825530685-43-menta-latte-ice.webp",
       "category": "refrescos"
     },
     {
@@ -414,7 +414,7 @@
       "name": "Caramel latte ice",
       "description": "Espresso con leche fria, hielo y toque de jarabe de caramelo. Dulce, cremoso y tostado.",
       "price": 4200,
-      "image": "hero-cafe.jpg",
+      "image": "uploads/1796825530685-41-caramel-latte-ice.webp",
       "category": "refrescos"
     },
     {
@@ -430,7 +430,7 @@
       "name": "Frapuccino",
       "description": "Batido cremoso de cafe con hielo, leche y toque dulce. Elige vainilla, caramelo, chocolate o cafe clasico.",
       "price": 4000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/2d6a8867-126a-4fc5-a412-1ce8dec3c9b3.webp",
+      "image": "uploads/1796825530685-21-frapuccino-caramelo.webp",
       "category": "refrescos",
       "popular": true
     },
@@ -447,7 +447,7 @@
       "name": "Jugos Naturales sabores",
       "description": "Preparado al momento con pulpa de fruta natural. Elige pina, mango, melon o berries. Con agua o con leche.",
       "price": 4200,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/6005de58-c122-4fdf-9615-e5fdc34def19.webp",
+      "image": "uploads/1796825530685-22-jugos-naturales-sabores.webp",
       "category": "refrescos"
     },
     {
@@ -479,7 +479,7 @@
       "name": "Pan de chocolate",
       "description": "Masa de hojaldre esponjosa y dorada, rellena con crema de cacao.",
       "price": 1500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/34b2e56e-d4cc-4c5c-92d6-b56e292a9f9e.webp",
+      "image": "uploads/1796825530685-23-pan-de-chocolate.webp",
       "category": "dulzura"
     },
     {
@@ -487,7 +487,7 @@
       "name": "Dona sabores",
       "description": "Donas de distintos sabores como mermelada, crema pastelera, chocolate o manjar.",
       "price": 1500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/fc4de40e-f0aa-496b-b217-fa9597ccde00.webp",
+      "image": "uploads/1796825530685-24-dona-frambuesa.webp",
       "category": "dulzura"
     },
     {
@@ -495,7 +495,7 @@
       "name": "Medialuna",
       "description": "Clasica medialuna horneada, suave y dorada, rellena con cremoso manjar.",
       "price": 1500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/b05c7026-c07f-4c70-980a-8fb2658e3af8.webp",
+      "image": "uploads/1796825530685-25-medialuna-croissant.webp",
       "category": "dulzura"
     },
     {
@@ -503,7 +503,7 @@
       "name": "Dulces de la semana",
       "description": "Tortas, pies y delicias que cambian cada semana. Consulta por las opciones disponibles.",
       "price": 4000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/cccc450f-261e-4a71-85dd-192881f97590.webp",
+      "image": "uploads/1796825530685-26-tarta-dulce-enrejada.webp",
       "category": "dulzura",
       "popular": true
     },
@@ -512,7 +512,7 @@
       "name": "Tostada smore",
       "description": "Pan tostado con cacao y marshmallow, ideal para los mas golosos.",
       "price": 3000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/642e9170-f659-4d68-ad68-60dec79b9770.webp",
+      "image": "uploads/1796825530685-27-tostada-smore.webp",
       "category": "dulzura"
     },
     {
@@ -520,7 +520,7 @@
       "name": "Muffin Zanahoria Nuez",
       "description": "Muffin casero de zanahoria con nuez.",
       "price": 3000,
-      "image": "torta.jpg",
+      "image": "uploads/1796825530685-39-muffins-zanahoria-nueces.webp",
       "category": "dulzura"
     },
     {
@@ -528,7 +528,7 @@
       "name": "Ciabatta champinon",
       "description": "Crujiente pan ciabatta con champinones salteados, palta, lechuga y tomate.",
       "price": 7500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/630b3523-ae0e-4d39-89ed-8b76c22ae491.webp",
+      "image": "uploads/1796825530685-28-ciabatta-pollo-palta-2.webp",
       "category": "ciabatta"
     },
     {
@@ -536,7 +536,7 @@
       "name": "Ciabatta capresse",
       "description": "Crujiente pan ciabatta con queso de cabra fundido, aceituna morada, tomate fresco y albahaca.",
       "price": 7500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/bc21de7f-a6f3-4fa9-a954-a8b13394e8ae.webp",
+      "image": "uploads/1796825530685-19-ciabatta-capresse.webp",
       "category": "ciabatta"
     },
     {
@@ -544,7 +544,7 @@
       "name": "Ciabatta Pollo & Palta",
       "description": "Crujiente pan ciabatta relleno con pollo, palta fresca, lechuga y tomate.",
       "price": 7700,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/31311fe3-eccd-4ddb-93cc-b5a90a3421c3.webp",
+      "image": "uploads/1796825530685-17-ciabatta-pollo-palta.webp",
       "category": "ciabatta",
       "popular": true
     },
@@ -553,7 +553,7 @@
       "name": "Ciabatta bacon",
       "description": "Crujiente pan ciabatta con tocino dorado, lechuga fresca, tomate y queso derretido.",
       "price": 7700,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/b6a60a67-72f4-4151-bdd3-21a675021c25.webp",
+      "image": "uploads/1796825530685-18-ciabatta-vegetariana.webp",
       "category": "ciabatta"
     },
     {
@@ -561,7 +561,7 @@
       "name": "Ciabatta Carne",
       "description": "Crujiente pan ciabatta relleno con carne desmenuzada, palta fresca, lechuga y tomate.",
       "price": 7700,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/31311fe3-eccd-4ddb-93cc-b5a90a3421c3.webp",
+      "image": "uploads/1796825530685-28-ciabatta-pollo-palta-2.webp",
       "category": "ciabatta"
     },
     {
@@ -586,7 +586,7 @@
       "name": "Pizza Vegetariana",
       "description": "Masa artesanal con queso fundido, champinones salteados, pimenton y aceitunas.",
       "price": 5500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/b608fb12-4ab4-416c-a2e0-640694d1df46.webp",
+      "image": "uploads/1796825530685-11-pizza-vegetariana.webp",
       "category": "pizzas"
     },
     {
@@ -610,7 +610,7 @@
       "name": "Pizza Queso & Albahaca",
       "description": "Masa artesanal con queso fundido, rodajas de tomate fresco y albahaca recien cosechada.",
       "price": 5500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/78a55039-09c1-4479-a029-302ff7b834ef.webp",
+      "image": "uploads/1796825530685-12-pizza-queso-albahaca.webp",
       "category": "pizzas"
     },
     {
@@ -618,7 +618,7 @@
       "name": "Pizza Espanola",
       "description": "Masa artesanal con queso fundido, jamon, salame, pimenton y tomate fresco.",
       "price": 5500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/093122ca-b229-4714-976a-4d9d8791aef9.webp",
+      "image": "uploads/1796825530685-13-pizza-espanola.webp",
       "category": "pizzas"
     },
     {
@@ -626,7 +626,7 @@
       "name": "Selladito Jamon & Queso",
       "description": "Clasico pan de molde sellado y dorado, relleno con jamon y queso derretido.",
       "price": 2500,
-      "image": "postre.jpg",
+      "image": "uploads/1796825530685-38-selladito-jamon-queso.webp",
       "category": "selladitos"
     },
     {
@@ -634,7 +634,7 @@
       "name": "Selladito Espinaca & Queso",
       "description": "Pan de molde dorado y sellado, relleno con queso fundido y espinaca salteada.",
       "price": 2700,
-      "image": "postre.jpg",
+      "image": "uploads/1796825530685-37-selladito-espinaca-queso.webp",
       "category": "selladitos"
     },
     {
@@ -642,7 +642,7 @@
       "name": "Selladito Queso & Champinon",
       "description": "Pan de molde sellado y crujiente, relleno con queso fundido y champinones salteados.",
       "price": 2700,
-      "image": "postre.jpg",
+      "image": "uploads/1796825530685-44-selladito-queso-champinon.webp",
       "category": "selladitos"
     },
     {
@@ -650,7 +650,7 @@
       "name": "Tostada Palta",
       "description": "Pan de molde dorado y crujiente, untado con palta fresca.",
       "price": 3000,
-      "image": "postre.jpg",
+      "image": "uploads/1796825530685-36-tostadas-palta.webp",
       "category": "selladitos",
       "popular": true
     },
@@ -659,7 +659,7 @@
       "name": "Tostada Queso Tomate Albahaca",
       "description": "Pan crujiente con queso fundido, rodajas de tomate fresco y albahaca de nuestro huerto.",
       "price": 3000,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/32b8c039-a770-4308-8fa9-884a3a169459.webp",
+      "image": "uploads/1796825530685-14-tostada-queso-tomate-albahaca.webp",
       "category": "selladitos"
     },
     {
@@ -667,7 +667,7 @@
       "name": "Fajita Pollo",
       "description": "Tortilla suave rellena con pollo, lechuga fresca, palta, tomate y granos de choclo.",
       "price": 3900,
-      "image": "mariscos.jpg",
+      "image": "uploads/1796825530685-35-fajita-de-pollo.webp",
       "category": "fajitas"
     },
     {
@@ -683,7 +683,7 @@
       "name": "Fajita sin Gluten",
       "description": "Tortilla sin gluten rellena con ingredientes frescos y sabrosos a eleccion, en version pollo o vegetariana.",
       "price": 4500,
-      "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/7e267639-f016-4d1a-837c-54b61f258b8c.webp",
+      "image": "uploads/1796825530685-15-fajita-sin-gluten.webp",
       "category": "fajitas"
     },
     {
@@ -723,7 +723,7 @@
       "name": "Focaccia Pollo & PAlta",
       "description": "Focaccia Artesanal: Crujiente por fuera, suave y aireada por dentro\nDisfruta del auténtico sabor de la tradición italiana en cada bocado. Nuestra focaccia se elabora de forma artesanal con fermentación lenta, lo que garantiza una miga esponjosa, ligera y llena de alveolos, coronada con una corteza dorada y crocante gracias a un generoso toque de aceite de oliva extra virgen",
       "price": 7500,
-      "image": "uploads/1796820781585-0-focaccia-pollo-palta.webp",
+      "image": "uploads/1796825530685-16-focaccia-romero-ajo.webp",
       "category": "ciabatta",
       "popular": false,
       "available": true
