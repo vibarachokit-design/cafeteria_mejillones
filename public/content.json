@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:53:01.585Z",
+  "updatedAt": "2026-12-09T13:20:10.349Z",
   "brand": {
     "name": "Espacio Kihnally",
     "slogan": "Donde el Norte se siente",
@@ -216,7 +216,7 @@
     {
       "id": 1,
       "name": "Butterfly Lemonade",
-      "description": "Una novedosa propuesta de limonada con te de mariposa, miel y agua con gas",
+      "description": "Una novedosa propuesta de limonada con te de mariposa, miel y agua con gas.",
       "price": 4200,
       "image": "https://d2nagnwby8accc.cloudfront.net/companies/products/images/800/0c4e7c5c-a905-4761-a95a-76d7cf3d486e.webp",
       "category": "novedades",
