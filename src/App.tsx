@@ -1,77 +1,65 @@
-import { useEffect, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Toaster } from '@/components/ui/sonner';
-import { CartProvider } from '@/context/CartContext';
-import { MenuProvider } from '@/context/MenuContext';
+import { ContentProvider, useContent } from '@/context/ContentContext';
 import Navbar from './sections/Navbar';
-import Hero from './sections/Hero';
 import Menu from './sections/Menu';
 import About from './sections/About';
 import Gallery from './sections/Gallery';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
-import CartDrawer from './sections/CartDrawer';
-import AdminPanel from './sections/AdminPanel';
 
-type ViewMode = 'customer' | 'staff';
+const AdminApp = lazy(() => import('./admin/AdminApp'));
+
+const isAdminHash = () => typeof window !== 'undefined' && window.location.hash === '#admin';
+
+function PreviewBanner() {
+  const { isPreview } = useContent();
+  if (!isPreview) return null;
+  return (
+    <div className="fixed top-0 inset-x-0 z-[60] bg-amber-400 text-amber-950 text-center text-sm font-medium py-1">
+      Vista previa del borrador — estos cambios aún no están publicados
+    </div>
+  );
+}
+
+function PublicSite() {
+  return (
+    <ContentProvider>
+      <div className="min-h-screen bg-ocean-50/30">
+        <PreviewBanner />
+        <Navbar />
+        <main>
+          <Menu />
+          <About />
+          <Gallery />
+          <Contact />
+        </main>
+        <Footer />
+        <Toaster position="top-center" richColors />
+      </div>
+    </ContentProvider>
+  );
+}
 
 function App() {
-  const viewMode = useMemo<ViewMode>(() => {
-    if (typeof window === 'undefined') return 'customer';
-
-    const params = new URLSearchParams(window.location.search);
-    const mode = params.get('vista')?.toLowerCase();
-
-    if (mode === 'garzona' || mode === 'staff' || mode === 'operacion') {
-      return 'staff';
-    }
-
-    return 'customer';
-  }, []);
+  const [isAdmin, setIsAdmin] = useState(isAdminHash);
 
   useEffect(() => {
-    document.title = 'Espacio Kihnally - Donde el Norte se siente';
+    const onHashChange = () => setIsAdmin(isAdminHash());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    if (window.location.hash) return;
+  if (isAdmin) {
+    return (
+      <Suspense fallback={<div className="p-10 text-center text-ocean-700">Cargando panel…</div>}>
+        <AdminApp />
+        <Toaster position="top-center" richColors />
+      </Suspense>
+    );
+  }
 
-    const timeoutId = window.setTimeout(() => {
-      const menuSection = document.getElementById('menu');
-      menuSection?.scrollIntoView({ block: 'start' });
-    }, 150);
-
-    return () => window.clearTimeout(timeoutId);
-  }, [viewMode]);
-
-  return (
-    <MenuProvider>
-      <CartProvider>
-        <div className="min-h-screen bg-ocean-50/30">
-          <Navbar mode={viewMode} />
-          <main>
-            {viewMode === 'staff' ? <Hero mode={viewMode} /> : null}
-            <Menu mode={viewMode} />
-            {viewMode === 'customer' ? (
-              <>
-                <About />
-                <Gallery />
-                <Contact />
-              </>
-            ) : null}
-          </main>
-          <Footer mode={viewMode} />
-          {viewMode === 'staff' ? (
-            <>
-              <CartDrawer />
-              <AdminPanel />
-            </>
-          ) : null}
-          <Toaster position="top-center" richColors />
-        </div>
-      </CartProvider>
-    </MenuProvider>
-  );
+  return <PublicSite />;
 }
 
 export default App;

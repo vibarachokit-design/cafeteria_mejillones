@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
+# Espacio Kihnally — carta digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio en React + Vite publicado en GitHub Pages:
+https://vibarachokit-design.github.io/cafeteria_mejillones/
 
-Currently, two official plugins are available:
+No usa bases de datos externas (se eliminó Supabase). Todo el contenido vive en el propio repositorio.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Cómo se administra
 
-## React Compiler
+Panel: **https://vibarachokit-design.github.io/cafeteria_mejillones/#admin**
+(también hay un candado pequeño en el pie de página).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Desde el panel se editan:
 
-## Expanding the ESLint configuration
+- **Productos**: nombre, descripción, precio, categoría, foto, destacado, visible/oculto, orden.
+- **Categorías**: nombre, ícono y orden.
+- **Textos**: marca y logo, sección menú, “Nosotros”, contacto/horarios/redes y pie de página.
+- **Galería**: fotos, descripciones y categorías.
+- **Cuenta**: cambiar usuario/contraseña, descargar o importar respaldos.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Los cambios quedan como **borrador** (guardado en el navegador) hasta presionar **Publicar**.
+“Vista previa” abre el sitio mostrando el borrador. Al publicar se crea un commit con
+`public/content.json` y las fotos nuevas en `public/uploads/`; GitHub Actions redespliega el
+sitio y los cambios se ven en 1–2 minutos.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Primera configuración (una sola vez)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. Crea un token en GitHub → Settings → Developer settings → **Fine-grained tokens**:
+   - Repository access: *Only select repositories* → `cafeteria_mejillones`
+   - Permissions → **Contents: Read and write** (opcional: Actions: Read-only)
+2. Abre `#admin`, pega el token y define el usuario y contraseña del administrador.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+El token queda cifrado (AES-256 con una clave derivada de la contraseña, PBKDF2) en
+`public/admin-config.json`. Sin la contraseña no se puede publicar nada.
+Si se olvida la contraseña: “¿Olvidaste la contraseña?” en el login y configurar con un token nuevo.
+
+> Usa una contraseña larga: el archivo cifrado es público, así que una contraseña débil podría
+> adivinarse por fuerza bruta. Si el token vence, repite la configuración con uno nuevo.
+
+## Archivos clave
+
+| Archivo | Para qué |
+| --- | --- |
+| `public/content.json` | Contenido publicado (lo escribe el panel). Si no existe se usa `src/content/defaultContent.ts`. |
+| `public/uploads/` | Fotos subidas desde el panel. |
+| `public/admin-config.json` | Usuario + token cifrado. |
+| `src/admin/` | Panel de administración. |
+| `src/content/` | Tipos y contenido por defecto. |
+
+## Desarrollo local
+
+```bash
+npm install
+npm run dev      # http://localhost:5173/cafeteria_mejillones/
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Cada push a `main` despliega automáticamente (`.github/workflows/deploy.yml`).
+Si editas código a mano, haz `git pull` antes: el panel también hace commits en `main`.

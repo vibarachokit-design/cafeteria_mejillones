@@ -1,64 +1,33 @@
-import {
-  BookOpen,
-  Coffee,
-  Croissant,
-  CupSoda,
-  Pizza,
-  Sandwich,
-  Sparkles,
-  UtensilsCrossed,
-} from 'lucide-react';
+import type { MenuCategory, MenuProduct } from '@/content/types';
 
-export const asset = (path: string) =>
-  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+export type { MenuProduct };
 
-export interface MenuProduct {
-  id: number;
-  name: string;
-  description: string;
-  price: number;
-  image: string;
-  category: string;
-  popular?: boolean;
-}
-
-export const menuCategories = [
-  { id: 'novedades', name: 'Novedades', icon: Sparkles },
-  { id: 'tazas', name: 'Tazas con Alma', icon: Coffee },
-  { id: 'refrescos', name: 'Refrescos del Desierto', icon: CupSoda },
-  { id: 'dulzura', name: 'Dulzura del Norte', icon: Croissant },
-  { id: 'ciabatta', name: 'Ciabatta Raices del Norte', icon: Sandwich },
-  { id: 'pizzas', name: 'Pizzas Rondas del Desierto', icon: Pizza },
-  { id: 'selladitos', name: 'Selladitos y Tostadas', icon: UtensilsCrossed },
-  { id: 'fajitas', name: 'Fajitas Peninsula', icon: UtensilsCrossed },
-  { id: 'boutique', name: 'Boutique Kihnally', icon: BookOpen },
-] as const;
-
-export const availableProductImages = [
-  'cafe-latte.jpg',
-  'postre.jpg',
-  'empanadas.jpg',
-  'bahia.jpg',
-  'caldo.jpg',
-  'hero-cafe.jpg',
-  'mariscos.jpg',
-  'torta.jpg',
+export const menuCategories: MenuCategory[] = [
+  { id: 'novedades', name: 'Novedades', icon: 'Sparkles' },
+  { id: 'tazas', name: 'Tazas con Alma', icon: 'Coffee' },
+  { id: 'refrescos', name: 'Refrescos del Desierto', icon: 'CupSoda' },
+  { id: 'dulzura', name: 'Dulzura del Norte', icon: 'Croissant' },
+  { id: 'ciabatta', name: 'Ciabatta Raices del Norte', icon: 'Sandwich' },
+  { id: 'pizzas', name: 'Pizzas Rondas del Desierto', icon: 'Pizza' },
+  { id: 'selladitos', name: 'Selladitos y Tostadas', icon: 'UtensilsCrossed' },
+  { id: 'fajitas', name: 'Fajitas Peninsula', icon: 'UtensilsCrossed' },
+  { id: 'boutique', name: 'Boutique Kihnally', icon: 'BookOpen' },
 ];
 
 const fallbackImageByCategory: Record<string, string> = {
-  novedades: asset('bahia.jpg'),
-  tazas: asset('cafe-latte.jpg'),
-  refrescos: asset('hero-cafe.jpg'),
-  dulzura: asset('torta.jpg'),
-  ciabatta: asset('empanadas.jpg'),
-  pizzas: asset('empanadas.jpg'),
-  selladitos: asset('postre.jpg'),
-  fajitas: asset('mariscos.jpg'),
-  boutique: asset('bahia.jpg'),
+  novedades: 'bahia.jpg',
+  tazas: 'cafe-latte.jpg',
+  refrescos: 'hero-cafe.jpg',
+  dulzura: 'torta.jpg',
+  ciabatta: 'empanadas.jpg',
+  pizzas: 'empanadas.jpg',
+  selladitos: 'postre.jpg',
+  fajitas: 'mariscos.jpg',
+  boutique: 'bahia.jpg',
 };
 
 export const getFallbackImageForCategory = (category: string) =>
-  fallbackImageByCategory[category] || asset('cafe-latte.jpg');
+  fallbackImageByCategory[category] || 'cafe-latte.jpg';
 
 const remoteOrFallback = (image: string | null, category: string) =>
   image || getFallbackImageForCategory(category);

@@ -1,0 +1,47 @@
+import {
+  Beer,
+  BookOpen,
+  Cake,
+  Coffee,
+  Cookie,
+  Croissant,
+  CupSoda,
+  Fish,
+  Gift,
+  IceCreamCone,
+  Leaf,
+  Pizza,
+  Salad,
+  Sandwich,
+  Soup,
+  Sparkles,
+  Star,
+  UtensilsCrossed,
+  Wine,
+  type LucideIcon,
+} from 'lucide-react';
+
+export const CATEGORY_ICONS: Record<string, LucideIcon> = {
+  Sparkles,
+  Coffee,
+  CupSoda,
+  Croissant,
+  Sandwich,
+  Pizza,
+  UtensilsCrossed,
+  BookOpen,
+  Cake,
+  Cookie,
+  IceCreamCone,
+  Salad,
+  Soup,
+  Fish,
+  Wine,
+  Beer,
+  Leaf,
+  Gift,
+  Star,
+};
+
+export const getCategoryIcon = (name: string): LucideIcon =>
+  CATEGORY_ICONS[name] ?? UtensilsCrossed;

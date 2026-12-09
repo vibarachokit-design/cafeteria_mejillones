@@ -1,56 +1,27 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { MapPin, Phone, Clock, Mail, Send, Facebook, Instagram, MessageCircle, Home, ShoppingBag, Truck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from 'sonner';
-
-const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
-
-const contactInfo = [
-  {
-    icon: MapPin,
-    title: 'Dirección',
-    content: 'Pje. Lord Cochrane 049',
-    subContent: 'Mejillones, Antofagasta, Chile',
-  },
-  {
-    icon: Phone,
-    title: 'Teléfono',
-    content: '+56 9 3380 6302',
-    subContent: 'Llamadas y WhatsApp',
-  },
-  {
-    icon: Clock,
-    title: 'Horario',
-    content: 'Lunes a Domingo',
-    subContent: 'Martes: Cerrado',
-  },
-  {
-    icon: Mail,
-    title: 'Email',
-    content: 'espaciokihnally@gmail.com',
-    subContent: 'Responde en 24 hrs',
-  },
-];
-
-const socialLinks = [
-  { icon: Facebook, href: '#', label: 'Facebook' },
-  { icon: Instagram, href: 'https://www.instagram.com/espacio_kihnally', label: 'Instagram' },
-  { icon: MessageCircle, href: 'https://api.whatsapp.com/send?phone=56933806302', label: 'WhatsApp' },
-];
-
-const schedule = [
-  { day: 'Domingo', hours: '17:00 - 23:30' },
-  { day: 'Lunes', hours: '17:00 - 23:00' },
-  { day: 'Martes', hours: 'Cerrado' },
-  { day: 'Miércoles', hours: '17:00 - 23:00' },
-  { day: 'Jueves', hours: '17:00 - 23:00' },
-  { day: 'Viernes', hours: '17:00 - 23:30' },
-  { day: 'Sábado', hours: '17:00 - 23:30' },
-];
+import { useContent } from '@/context/ContentContext';
+import { resolveImage, whatsappUrl } from '@/content/images';
 
 const Contact = () => {
+  const { content } = useContent();
+  const c = content.contact;
+  const contactInfo = [
+    { icon: MapPin, title: 'Dirección', content: c.address, subContent: c.addressDetail },
+    { icon: Phone, title: 'Teléfono', content: c.phone, subContent: c.phoneDetail },
+    { icon: Clock, title: 'Horario', content: c.hoursSummary, subContent: c.hoursDetail },
+    { icon: Mail, title: 'Email', content: c.email, subContent: c.emailDetail },
+  ].filter((info) => info.content);
+  const socialLinks = [
+    { icon: Facebook, href: c.facebookUrl, label: 'Facebook' },
+    { icon: Instagram, href: c.instagramUrl, label: 'Instagram' },
+    { icon: MessageCircle, href: c.whatsappNumber ? whatsappUrl(c.whatsappNumber) : '', label: 'WhatsApp' },
+  ].filter((social) => social.href);
+  const schedule = c.schedule;
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -69,11 +40,19 @@ const Contact = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    // Sin backend: el mensaje se envía por WhatsApp con los datos del formulario.
+    const text = [
+      `Hola, soy ${formData.name}.`,
+      formData.message,
+      formData.email ? `Email: ${formData.email}` : '',
+      formData.phone ? `Teléfono: ${formData.phone}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    window.open(whatsappUrl(c.whatsappNumber, text), '_blank', 'noopener,noreferrer');
 
-    toast.success('¡Mensaje enviado!', {
-      description: 'Nos pondremos en contacto contigo pronto.',
+    toast.success('Abriendo WhatsApp…', {
+      description: 'Revisa el mensaje y envíalo desde WhatsApp.',
     });
 
     setFormData({ name: '', email: '', phone: '', message: '' });
@@ -87,6 +66,8 @@ const Contact = () => {
     }));
   };
 
+  if (!c.enabled) return null;
+
   return (
     <section id="contacto" className="hidden md:block py-20 bg-white relative overflow-hidden">
       {/* Background Decoration */}
@@ -97,14 +78,13 @@ const Contact = () => {
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-ocean-100 rounded-full mb-4">
             <Mail className="w-4 h-4 text-ocean-600" />
-            <span className="text-ocean-700 text-sm font-medium">Contáctanos</span>
+            <span className="text-ocean-700 text-sm font-medium">{c.badge}</span>
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-bold text-ocean-900 mb-4">
-            Visítanos
+            {c.title}
           </h2>
           <p className="text-ocean-600 max-w-2xl mx-auto">
-            Estamos ubicados en el corazón de Mejillones. 
-            Ven a disfrutar de una experiencia única con los sabores del norte.
+            {c.subtitle}
           </p>
         </div>
 
@@ -176,10 +156,10 @@ const Contact = () => {
             {/* Social Links */}
             <div className="p-6 bg-ocean-900 rounded-2xl text-white">
               <h3 className="font-display font-semibold text-lg mb-4">
-                Síguenos en redes
+                {c.socialTitle}
               </h3>
               <p className="text-white/70 mb-6">
-                Mantente al día con nuestras novedades, promociones especiales y eventos.
+                {c.socialText}
               </p>
               <div className="flex gap-3">
                 {socialLinks.map((social, index) => {
@@ -203,13 +183,13 @@ const Contact = () => {
             {/* Map Placeholder */}
             <div className="mt-6 rounded-2xl overflow-hidden h-48 bg-ocean-100 relative">
               <img
-                src={asset('bahia.jpg')}
+                src={resolveImage(c.mapImage)}
                 alt="Ubicación"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-ocean-900/40 flex items-center justify-center">
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=-23.0997271,-70.4567622"
+                  href={c.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-3 bg-white rounded-full font-medium text-ocean-900 hover:bg-ocean-50 transition-colors"
@@ -314,7 +294,7 @@ const Contact = () => {
                 ¿Prefieres escribirnos directamente?
               </p>
               <a
-                href="https://api.whatsapp.com/send?phone=56933806302"
+                href={whatsappUrl(c.whatsappNumber)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 w-full py-3 bg-green-500 text-white rounded-xl font-medium hover:bg-green-600 transition-colors"
