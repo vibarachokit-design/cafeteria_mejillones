@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "username": "admin",
+  "salt": "rnONfUJ+cWdWNVbfo54ESw==",
+  "iv": "aUi8jE5Gbf/8pJlU",
+  "iterations": 310000,
+  "encryptedToken": "aOdMI0SLGwt3wKogDOoH2EWrsafvewwSu9s5/tK4aUaqGaagOGcRd4qZYjbznNko/yyLQ1qblTdXOuQ05lr31LgWZqAjQW5JqPUpvR3TKqIWW3c3s+CbKnLQpZWTPocCZkJNusPIhb+unfd0Eg==",
+  "repo": {
+    "owner": "vibarachokit-design",
+    "repo": "cafeteria_mejillones",
+    "branch": "main"
+  }
+}
